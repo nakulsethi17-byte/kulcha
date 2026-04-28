@@ -1,0 +1,2 @@
+aloo naan    -rs 40
+paneer naan  -rs 60
